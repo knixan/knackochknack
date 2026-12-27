@@ -38,7 +38,7 @@ export const STAFF = [
   s('elsa', 'Elsa Nordlund', 'kiropraktor', 'ost', 'Verksamhetschef. Arbetar mest med långvarig ländryggssmärta.', { chief: true }),
   s('viktor', 'Viktor Almgren', 'kiropraktor', 'ost', 'Nacke och huvudvärk, ofta hos dig som arbetar vid skärm.'),
   s('maja', 'Maja Lindqvist', 'naprapat', 'ost', 'Löpare och skidåkare är hennes vanligaste patienter.'),
-  s('amir', 'Amir Rahimi', 'fysioterapeut', 'ost', 'Rehab efter ryggskott och diskbråck.'),
+  s('kristian', 'Kristian Engström', 'fysioterapeut', 'ost', 'Rehab efter ryggskott och diskbråck.'),
   s('ingrid', 'Ingrid Falk', 'lakare', 'ost', 'Specialist i allmänmedicin. Bedömer remisser och intyg.'),
   s('sofia', 'Sofia Bergman', 'reception', 'ost', ''),
   s('johan', 'Johan Ekdahl', 'kiropraktor', 'sod', 'Behandlar hela rörelsekedjan, från fot till nacke.', { chief: true }),

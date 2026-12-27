@@ -122,7 +122,7 @@ legend { margin-bottom: 8px; }
 .ph-person { fill: #143c3933; }
 .ph-cap { position: absolute; left: 12px; bottom: 12px; max-width: calc(100% - 24px); background: #fffffff0; border-radius: 4px; padding: 6px 10px; font-size: .8125rem; line-height: 1.35; }
 .ph-cap b, .ph-cap span { display: block; overflow-wrap: anywhere; }
-.avatar { display: inline-grid; place-items: center; border-radius: 50%; object-fit: cover; flex: none; font-weight: 600; background: var(--fog); color: var(--pine-3); }
+.avatar { display: inline-grid; place-items: center; border-radius: 50%; object-fit: cover; object-position: 50% 0; flex: none; font-weight: 600; background: var(--fog); color: var(--pine-3); }
 .av-1 { background: #cfe2d3; }
 .av-2 { background: #bfd5d0; }
 .av-3 { background: #d3dee6; }

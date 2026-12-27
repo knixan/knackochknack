@@ -5,7 +5,7 @@ import { autoOffer, patient, slotKey, user } from './logic.js'
 
 // Tillståndet är demodata plus en lista händelser. Händelserna sparas i webbläsaren
 // och spelas upp igen vid omladdning, vilket också gör att allt går att ångra.
-const KEY = `knakknack:${TODAY}`
+const KEY = `knakknack:2:${TODAY}`
 const SEED = buildSeed()
 const patch = (arr, id, p) => arr.map((x) => (x.id === id ? { ...x, ...(typeof p === 'function' ? p(x) : p) } : x))
 

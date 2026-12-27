@@ -52,7 +52,7 @@ export default function Calendar({ r }) {
         {view === 'vecka' && <Select aria-label="Behandlare" value={one?.id} onChange={(e) => setSid(e.target.value)} options={staff.map((u) => [u.id, u.name])} />}
         {view !== 'manad' && <div className="legend">{['bokad', 'ankommen', 'pagar', 'klar', 'utebliven'].map((k) => <span key={k} className={`status s-${k}`}><i />{STATUS[k]}</span>)}</div>}</div>
       {!staff.length ? <p className="empty">Mottagningen har inga behandlare än.</p> : view === 'manad' ? <Month date={date} staff={staff} pick={(d) => { setDate(d); setView('dag') }} /> : (
-        <div className="cal" ref={box} style={{ '--n': cols.length, '--c': view === 'dag' ? '174px' : '150px' }}>
+        <div className="cal" ref={box} style={{ '--n': cols.length, '--c': view === 'dag' ? '184px' : '150px' }}>
           <div className="cal-h"><span />{cols.map((c) => <div key={c.key} className={view === 'vecka' && c.date === TODAY ? 'tod' : ''}>{view === 'dag' ? <><Avatar name={c.u.name} id={c.u.id} size={30} /><span><b>{c.u.name}</b><small>{ROLES[c.u.role].replace('Leg. ', '')}</small></span></> : <button onClick={() => { setDate(c.date); setView('dag') }}><b>{cap(fDay(c.date))}</b></button>}</div>)}</div>
           <div className="cal-b" style={{ height: 540 * PX }}>
             <div className="hrs">{Array.from({ length: 9 }, (_, i) => <span key={i} style={{ top: i * 60 * PX }}>{hm(480 + i * 60)}</span>)}</div>

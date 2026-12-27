@@ -44,7 +44,10 @@ export default function Site({ r }) {
           <div><h3>För patienter</h3><ul><li><a href="#/behandlingar">Behandlingar och priser</a></li><li><a href="#/mina-sidor">Mina sidor</a></li><li><a href="#/fragor">Avbokning och frågor</a></li></ul></div>
           <div><h3>För personal</h3><ul><li><a href="#/admin">Journalsystem</a></li><li><a href="#/super">Superadmin</a></li></ul></div>
         </div>
-        <p className="foot-note">Knak &amp; Knäck är ett påhittat företag. Personer, adresser, priser och patientuppgifter är exempel. Vid akut fara, ring 112. För sjukvårdsrådgivning, ring 1177.</p>
+        <div className="foot-note">
+          <p>Fiktiv designmockup. Företaget, kontaktuppgifterna och projekten är påhittade.<br />Vid akut fara, ring 112. För sjukvårdsrådgivning, ring 1177.</p>
+          <p>Kod och Design <a href="https://kodochdesign.se">Josefine Eriksson</a></p>
+        </div>
       </div></footer>
     </div>
   )

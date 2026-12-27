@@ -137,7 +137,7 @@ export function buildSeed() {
   put(hero, -27, 600, 'elsa', 'aterbesok', 'klar')
   put(hero, -20, 540, 'ingrid', 'lakare', 'klar')
   put(hero, -14, 570, 'elsa', 'aterbesok', 'klar')
-  put(hero, -7, 840, 'amir', 'rehab', 'klar')
+  put(hero, -7, 840, 'kristian', 'rehab', 'klar')
   put(hero, 0, 600, 'elsa', 'aterbesok', 'pagar')
   put(hero, 8, 570, 'elsa', 'aterbesok', 'bokad')
   for (let i = appts.length - 1; i >= 0; i--) if (appts[i].patientId === patients[1].id && appts[i].date === TODAY) appts.splice(i, 1)
@@ -152,7 +152,7 @@ export function buildSeed() {
     wl(2, el[21], 'aterbesok', [1, 2, 3], 'fm', 'normal', 9, 'elsa'),
     wl(3, el[33], 'nybesok', [1, 2, 3, 4, 5], 'em', 'normal', 6),
     wl(4, el[47], 'naprapati', [2, 4], 'any', 'normal', 4),
-    wl(5, el[58], 'rehab', [1, 3, 5], 'fm', 'normal', 12, 'amir'),
+    wl(5, el[58], 'rehab', [1, 3, 5], 'fm', 'normal', 12, 'kristian'),
     wl(6, el[72], 'aterbesok', [1, 2, 3, 4, 5], 'em', 'normal', 3),
     wl(7, el[90], 'lakare', [1, 2, 3, 4, 5], 'any', 'akut', 1),
     wl(8, byClinic.sod[12], 'aterbesok', [1, 2, 3, 4, 5], 'any', 'normal', 5),
@@ -197,7 +197,7 @@ export function buildSeed() {
   const links = [
     { id: 'L1', slug: 'aterbesok-elsa', name: 'Återbesök hos Elsa', clinicId: 'ost', treatmentId: 'aterbesok', staffId: 'elsa', days: [1, 2, 3, 4, 5], part: 'any', expires: addDays(TODAY, 60), max: null, opens: 212, uses: 148, tagIds: [], active: true },
     { id: 'L2', slug: 'foretag-nybesok', name: 'Nybesök för företagskunder', clinicId: 'ost', treatmentId: 'nybesok', staffId: null, days: [1, 2, 3, 4], part: 'fm', expires: addDays(TODAY, 30), max: 40, opens: 57, uses: 23, tagIds: ['foretag'], active: true },
-    { id: 'L3', slug: 'rehab-efter-ryggskott', name: 'Rehab efter ryggskott', clinicId: 'ost', treatmentId: 'rehab', staffId: 'amir', days: [1, 3, 5], part: 'any', expires: addDays(TODAY, 90), max: null, opens: 96, uses: 61, tagIds: [], active: true },
+    { id: 'L3', slug: 'rehab-efter-ryggskott', name: 'Rehab efter ryggskott', clinicId: 'ost', treatmentId: 'rehab', staffId: 'kristian', days: [1, 3, 5], part: 'any', expires: addDays(TODAY, 90), max: null, opens: 96, uses: 61, tagIds: [], active: true },
     { id: 'L4', slug: 'lopning-host', name: 'Löparveckan i höstas', clinicId: 'ost', treatmentId: 'naprapati', staffId: 'maja', days: [1, 2, 3, 4, 5], part: 'any', expires: addDays(TODAY, -12), max: 50, opens: 131, uses: 50, tagIds: ['idrott'], active: false },
     { id: 'L5', slug: 'gravid-backen', name: 'Bäckensmärta vid graviditet', clinicId: 'sod', treatmentId: 'nybesok', staffId: 'leila', days: [1, 2, 3, 4, 5], part: 'any', expires: addDays(TODAY, 120), max: null, opens: 88, uses: 39, tagIds: [], active: true },
   ]

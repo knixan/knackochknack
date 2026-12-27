@@ -1,7 +1,7 @@
 # Bilder i mockupen
 
 Mockupbilder för startsida, behandlingar och mottagningar ligger redan i den här mappen.
-Behandlarporträtten är avsiktligt lämnade som platshållare så att riktiga bilder kan läggas in senare.
+Porträtten för Östermalm finns. Övriga mottagningar visar platshållare tills du lägger in bilder. Originalen ligger i mappen `originalbilder`.
 
 Lägg en behandlarbild i den här mappen med namnet `team-<id>`, så ersätts platshållaren automatiskt. Format: jpg, jpeg, png, webp eller avif.
 
