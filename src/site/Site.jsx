@@ -23,7 +23,6 @@ export default function Site({ r }) {
     <div className="site">
       <a className="skip" href="#innehall" onClick={(e) => { e.preventDefault(); document.getElementById('innehall').focus() }}>Hoppa till innehållet</a>
       <div className="util"><div className="wrap">
-        <span className="util-note">Fiktiv mottagning, designmockup</span>
         <nav aria-label="Inloggning">
           <a href="#/mina-sidor"><UserRound size={15} />Mina sidor</a>
           <a href="#/admin"><ClipboardList size={15} />Journalsystem</a>

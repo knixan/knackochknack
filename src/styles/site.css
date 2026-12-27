@@ -3,7 +3,7 @@
 .site h3 { font-weight: 600; line-height: 1.3; font-size: 1.12rem; }
 .band { padding-block: clamp(56px, 7vw, 112px); }
 .util { background: var(--pine-3); color: #dbe7e4; font-size: .9rem; }
-.util .wrap { display: flex; justify-content: space-between; align-items: center; min-height: 40px; gap: 16px; }
+.util .wrap { display: flex; justify-content: flex-end; align-items: center; min-height: 40px; gap: 16px; }
 .util nav { display: flex; gap: 4px 22px; }
 .util a { display: inline-flex; gap: 6px; align-items: center; text-decoration: none; min-height: 40px; }
 .util a:hover { text-decoration: underline; text-underline-offset: 3px; }
@@ -267,7 +267,6 @@
   .sum.in-form { display: block; position: static; }
 }
 @media (max-width: 600px) {
-  .util-note { display: none; }
   .util nav { width: 100%; justify-content: space-between; gap: 8px; }
   .util { font-size: .875rem; }
   .logo { font-size: 1.35rem; }
